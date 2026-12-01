@@ -60,4 +60,3 @@ rm -rf $RPM_BUILD_ROOT
 %doc README.md docs/{ACKNOWLEDGEMENTS,DEVELOPERS,NEWS}.md
 %attr(755,root,root) %{_bindir}/pv
 %{_mandir}/man1/pv.1*
-%lang(uk) %{_localedir}/uk/LC_MESSAGES/pv.mo
